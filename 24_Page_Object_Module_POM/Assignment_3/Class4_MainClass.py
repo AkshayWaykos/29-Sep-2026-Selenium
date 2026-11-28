@@ -34,7 +34,6 @@ time.sleep(2)
 
 #Logout Page obj creation & methods calls
 
-
 logout=Logout(driver)
 time.sleep(2)
 logout.click_logoutBtn()

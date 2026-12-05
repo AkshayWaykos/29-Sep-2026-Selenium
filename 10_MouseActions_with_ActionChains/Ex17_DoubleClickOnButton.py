@@ -11,6 +11,7 @@ driver.execute_script("window.scroll(0,1000)")
 
 time.sleep(5)
 buttonDouble=driver.find_element(By.XPATH,"//button[@ondblclick='myFunction1()']")
+
 act=ActionChains(driver)
 
 act.double_click(buttonDouble).perform()
